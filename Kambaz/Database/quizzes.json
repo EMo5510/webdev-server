@@ -1,0 +1,369 @@
+[
+  {
+    "_id": "Q101",
+    "title": "Q1 - Rocket Propulsion Basics",
+    "course": "RS101",
+    "description": "Covers Newton's third law, thrust, and specific impulse from Module 1.",
+    "published": true,
+    "quizType": "GRADED_QUIZ",
+    "points": 10,
+    "assignmentGroup": "QUIZZES",
+    "shuffleAnswers": true,
+    "timeLimit": 20,
+    "multipleAttempts": false,
+    "howManyAttempts": 1,
+    "showCorrectAnswers": "AFTER_DUE_DATE",
+    "accessCode": "",
+    "oneQuestionAtATime": true,
+    "webcamRequired": false,
+    "lockQuestionsAfterAnswering": false,
+    "due": "2024-05-15",
+    "available": "2024-05-08",
+    "until": "2024-05-15",
+    "questions": [
+      {
+        "_id": "Q101-1",
+        "type": "MULTIPLE_CHOICE",
+        "title": "Thrust",
+        "points": 4,
+        "question": "Which law of motion explains how a rocket produces thrust?",
+        "choices": ["Newton's first law", "Newton's second law", "Newton's third law", "Kepler's first law"],
+        "correctAnswer": "Newton's third law"
+      },
+      {
+        "_id": "Q101-2",
+        "type": "TRUE_FALSE",
+        "title": "Vacuum",
+        "points": 3,
+        "question": "A rocket engine needs air to push against in order to produce thrust.",
+        "correctAnswer": false
+      },
+      {
+        "_id": "Q101-3",
+        "type": "FILL_IN_BLANK",
+        "title": "Isp units",
+        "points": 3,
+        "question": "Specific impulse is usually measured in ______.",
+        "possibleAnswers": ["seconds", "s"]
+      }
+    ]
+  },
+  {
+    "_id": "Q102",
+    "title": "Q2 - Combustion Chamber Practice",
+    "course": "RS101",
+    "description": "Ungraded practice on chamber pressure and propellant mixtures. Retake as many times as you like.",
+    "published": true,
+    "quizType": "PRACTICE_QUIZ",
+    "points": 6,
+    "assignmentGroup": "QUIZZES",
+    "shuffleAnswers": true,
+    "timeLimit": 15,
+    "multipleAttempts": true,
+    "howManyAttempts": 5,
+    "showCorrectAnswers": "IMMEDIATELY",
+    "accessCode": "",
+    "oneQuestionAtATime": false,
+    "webcamRequired": false,
+    "lockQuestionsAfterAnswering": false,
+    "due": "2024-05-22",
+    "available": "2024-05-15",
+    "until": "2024-05-29",
+    "questions": [
+      {
+        "_id": "Q102-1",
+        "type": "MULTIPLE_CHOICE",
+        "title": "Oxidizer",
+        "points": 2,
+        "question": "Which of these is a common liquid oxidizer?",
+        "choices": ["RP-1", "Liquid oxygen", "Hydrazine", "Aluminum powder"],
+        "correctAnswer": "Liquid oxygen"
+      },
+      {
+        "_id": "Q102-2",
+        "type": "TRUE_FALSE",
+        "title": "Chamber pressure",
+        "points": 2,
+        "question": "Raising chamber pressure generally increases thrust.",
+        "correctAnswer": true
+      },
+      {
+        "_id": "Q102-3",
+        "type": "FILL_IN_BLANK",
+        "title": "Mixture ratio",
+        "points": 2,
+        "question": "The ratio of oxidizer mass to fuel mass is called the ______ ratio.",
+        "possibleAnswers": ["mixture", "O/F", "oxidizer-to-fuel"]
+      }
+    ]
+  },
+  {
+    "_id": "Q103",
+    "title": "Midterm Exam - Propulsion Systems",
+    "course": "RS101",
+    "description": "Closed-book midterm covering Modules 1-3. Webcam required; enter the access code given in class.",
+    "published": false,
+    "quizType": "GRADED_QUIZ",
+    "points": 30,
+    "assignmentGroup": "EXAMS",
+    "shuffleAnswers": false,
+    "timeLimit": 60,
+    "multipleAttempts": false,
+    "howManyAttempts": 1,
+    "showCorrectAnswers": "AFTER_LAST_ATTEMPT",
+    "accessCode": "ROCKET24",
+    "oneQuestionAtATime": true,
+    "webcamRequired": true,
+    "lockQuestionsAfterAnswering": true,
+    "due": "2024-06-05",
+    "available": "2024-06-05",
+    "until": "2024-06-05",
+    "questions": [
+      {
+        "_id": "Q103-1",
+        "type": "MULTIPLE_CHOICE",
+        "title": "Nozzle shape",
+        "points": 10,
+        "question": "What nozzle shape accelerates exhaust to supersonic speed?",
+        "choices": ["Straight tube", "Converging only", "Converging-diverging", "Diverging only"],
+        "correctAnswer": "Converging-diverging"
+      },
+      {
+        "_id": "Q103-2",
+        "type": "TRUE_FALSE",
+        "title": "Solid motors",
+        "points": 10,
+        "question": "Solid rocket motors can be easily throttled and restarted.",
+        "correctAnswer": false
+      },
+      {
+        "_id": "Q103-3",
+        "type": "FILL_IN_BLANK",
+        "title": "Rocket equation",
+        "points": 10,
+        "question": "The ideal rocket equation is named after Konstantin ______.",
+        "possibleAnswers": ["Tsiolkovsky"]
+      }
+    ]
+  },
+  {
+    "_id": "Q104",
+    "title": "Mid-Semester Course Feedback",
+    "course": "RS101",
+    "description": "Anonymous survey about the pace and content of the course. Not graded.",
+    "published": true,
+    "quizType": "UNGRADED_SURVEY",
+    "points": 0,
+    "assignmentGroup": "ASSIGNMENTS",
+    "shuffleAnswers": false,
+    "timeLimit": 20,
+    "multipleAttempts": false,
+    "howManyAttempts": 1,
+    "showCorrectAnswers": "NEVER",
+    "accessCode": "",
+    "oneQuestionAtATime": false,
+    "webcamRequired": false,
+    "lockQuestionsAfterAnswering": false,
+    "due": "2024-05-31",
+    "available": "2024-05-20",
+    "until": "2024-06-07",
+    "questions": [
+      {
+        "_id": "Q104-1",
+        "type": "MULTIPLE_CHOICE",
+        "title": "Pace",
+        "points": 0,
+        "question": "How is the pace of the course so far?",
+        "choices": ["Too slow", "About right", "Too fast"],
+        "correctAnswer": ""
+      },
+      {
+        "_id": "Q104-2",
+        "type": "TRUE_FALSE",
+        "title": "Labs",
+        "points": 0,
+        "question": "The lab sessions help me understand the lecture material.",
+        "correctAnswer": true
+      }
+    ]
+  },
+  {
+    "_id": "Q105",
+    "title": "Q1 - Aerodynamic Forces",
+    "course": "RS102",
+    "description": "Lift, drag, and the factors that affect them.",
+    "published": true,
+    "quizType": "GRADED_QUIZ",
+    "points": 12,
+    "assignmentGroup": "QUIZZES",
+    "shuffleAnswers": true,
+    "timeLimit": 20,
+    "multipleAttempts": true,
+    "howManyAttempts": 2,
+    "showCorrectAnswers": "AFTER_LAST_ATTEMPT",
+    "accessCode": "",
+    "oneQuestionAtATime": true,
+    "webcamRequired": false,
+    "lockQuestionsAfterAnswering": false,
+    "due": "2024-05-17",
+    "available": "2024-05-10",
+    "until": "2024-05-20",
+    "questions": [
+      {
+        "_id": "Q105-1",
+        "type": "MULTIPLE_CHOICE",
+        "title": "Four forces",
+        "points": 4,
+        "question": "Which of these is NOT one of the four forces of flight?",
+        "choices": ["Lift", "Drag", "Torque", "Weight"],
+        "correctAnswer": "Torque"
+      },
+      {
+        "_id": "Q105-2",
+        "type": "TRUE_FALSE",
+        "title": "Angle of attack",
+        "points": 4,
+        "question": "Increasing the angle of attack past the critical angle causes a stall.",
+        "correctAnswer": true
+      },
+      {
+        "_id": "Q105-3",
+        "type": "FILL_IN_BLANK",
+        "title": "Bernoulli",
+        "points": 4,
+        "question": "Faster-moving air over a wing has ______ pressure than slower air below it.",
+        "possibleAnswers": ["lower", "less"]
+      }
+    ]
+  },
+  {
+    "_id": "Q106",
+    "title": "Wind Tunnel Project Check-in",
+    "course": "RS102",
+    "description": "Graded survey to report your team's progress on the wind tunnel project.",
+    "published": true,
+    "quizType": "GRADED_SURVEY",
+    "points": 5,
+    "assignmentGroup": "PROJECT",
+    "shuffleAnswers": false,
+    "timeLimit": 20,
+    "multipleAttempts": false,
+    "howManyAttempts": 1,
+    "showCorrectAnswers": "NEVER",
+    "accessCode": "",
+    "oneQuestionAtATime": false,
+    "webcamRequired": false,
+    "lockQuestionsAfterAnswering": false,
+    "due": "2024-06-01",
+    "available": "2024-05-25",
+    "until": "2024-06-03",
+    "questions": [
+      {
+        "_id": "Q106-1",
+        "type": "TRUE_FALSE",
+        "title": "Model built",
+        "points": 2,
+        "question": "Our team has finished building the test model.",
+        "correctAnswer": true
+      },
+      {
+        "_id": "Q106-2",
+        "type": "FILL_IN_BLANK",
+        "title": "Test runs",
+        "points": 3,
+        "question": "How many wind tunnel test runs has your team completed? ______",
+        "possibleAnswers": []
+      }
+    ]
+  },
+  {
+    "_id": "Q107",
+    "title": "Q1 - Orbital Mechanics",
+    "course": "RS103",
+    "description": "Kepler's laws and basic orbit types.",
+    "published": false,
+    "quizType": "GRADED_QUIZ",
+    "points": 8,
+    "assignmentGroup": "QUIZZES",
+    "shuffleAnswers": true,
+    "timeLimit": 20,
+    "multipleAttempts": false,
+    "howManyAttempts": 1,
+    "showCorrectAnswers": "AFTER_DUE_DATE",
+    "accessCode": "",
+    "oneQuestionAtATime": true,
+    "webcamRequired": false,
+    "lockQuestionsAfterAnswering": false,
+    "due": "2024-05-24",
+    "available": "2024-05-17",
+    "until": "2024-05-24",
+    "questions": [
+      {
+        "_id": "Q107-1",
+        "type": "MULTIPLE_CHOICE",
+        "title": "Orbit shape",
+        "points": 4,
+        "question": "According to Kepler's first law, planets orbit in what shape?",
+        "choices": ["Circle", "Ellipse", "Parabola", "Spiral"],
+        "correctAnswer": "Ellipse"
+      },
+      {
+        "_id": "Q107-2",
+        "type": "TRUE_FALSE",
+        "title": "Geostationary",
+        "points": 4,
+        "question": "A geostationary satellite orbits once every 24 hours above the equator.",
+        "correctAnswer": true
+      }
+    ]
+  },
+  {
+    "_id": "QDEMO1",
+    "title": "Demo Quiz - Organic Chemistry Basics",
+    "course": "RS104",
+    "description": "A short practice quiz to try out the quiz screens.\nYou have 3 attempts; correct answers are shown right after you submit.",
+    "published": true,
+    "quizType": "GRADED_QUIZ",
+    "points": 10,
+    "assignmentGroup": "QUIZZES",
+    "shuffleAnswers": true,
+    "timeLimit": 20,
+    "multipleAttempts": true,
+    "howManyAttempts": 3,
+    "showCorrectAnswers": "IMMEDIATELY",
+    "accessCode": "",
+    "oneQuestionAtATime": false,
+    "webcamRequired": false,
+    "lockQuestionsAfterAnswering": false,
+    "due": "2026-12-31",
+    "available": "2026-12-01",
+    "until": "2027-01-31",
+    "questions": [
+      {
+        "_id": "QDEMO1-1",
+        "type": "MULTIPLE_CHOICE",
+        "title": "Carbon bonds",
+        "points": 4,
+        "question": "How many covalent bonds does a carbon atom usually form?",
+        "choices": ["2", "3", "4", "6"],
+        "correctAnswer": "4"
+      },
+      {
+        "_id": "QDEMO1-2",
+        "type": "TRUE_FALSE",
+        "title": "Benzene",
+        "points": 2,
+        "question": "Benzene is an aromatic compound.",
+        "correctAnswer": true
+      },
+      {
+        "_id": "QDEMO1-3",
+        "type": "FILL_IN_BLANK",
+        "title": "Simplest alkane",
+        "points": 4,
+        "question": "The simplest alkane, CH4, is called ______.",
+        "possibleAnswers": ["methane", "CH4 methane"]
+      }
+    ]
+  }
+]
