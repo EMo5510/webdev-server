@@ -1,4 +1,5 @@
 import ModulesDao from "./dao";
+import { rejectNonEditor } from "../auth";
 
 export default function ModuleRoutes(app) {
   const dao = ModulesDao();
@@ -8,6 +9,7 @@ export default function ModuleRoutes(app) {
     res.json(modules);
   };
   const createModuleForCourse = async (req, res) => {
+    if (rejectNonEditor(req, res)) return;
     const { courseId } = req.params;
     const created = await dao.createModule({
       ...req.body,
@@ -16,10 +18,12 @@ export default function ModuleRoutes(app) {
     res.json(created);
   };
   const deleteModule = async (req, res) => {
+    if (rejectNonEditor(req, res)) return;
     const status = await dao.deleteModule(req.params.moduleId);
     res.send(status);
   };
   const updateModule = async (req, res) => {
+    if (rejectNonEditor(req, res)) return;
     const status = await dao.updateModule(req.params.moduleId, req.body);
     res.send(status);
   };

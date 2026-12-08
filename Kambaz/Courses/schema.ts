@@ -10,6 +10,7 @@ const courseSchema = new mongoose.Schema({
   startDate: Date,
   endDate: Date,
   department: String,
+  author: String,
   modules: [moduleSchema],
 },
 { collection: "courses" });

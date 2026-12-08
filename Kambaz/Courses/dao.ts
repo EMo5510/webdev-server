@@ -3,7 +3,10 @@ import model from "./model";
 
 export default function CoursesDao() {
   function findAllCourses() {
-    return model.find({}, { name: 1, description: 1, image: 1 });
+    return model.find({}, { name: 1, description: 1, image: 1, author: 1 });
+  }
+  function findCoursesByAuthor(userId) {
+    return model.find({ author: userId });
   }
   function findCourseById(courseId) {
     return model.findById(courseId);
@@ -21,6 +24,7 @@ export default function CoursesDao() {
   return {
     findAllCourses,
     findCourseById,
+    findCoursesByAuthor,
     createCourse,
     deleteCourse,
     updateCourse,

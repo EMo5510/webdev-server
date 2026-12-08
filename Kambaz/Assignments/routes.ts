@@ -1,4 +1,5 @@
 import AssignmentsDao from "./dao";
+import { rejectNonEditor } from "../auth";
 
 export default function AssignmentRoutes(app) {
   const dao = AssignmentsDao();
@@ -8,6 +9,7 @@ export default function AssignmentRoutes(app) {
     res.json(assignments);
   };
   const createAssignmentForCourse = async (req, res) => {
+    if (rejectNonEditor(req, res)) return;
     const created = await dao.createAssignment({
       ...req.body,
       course: req.params.courseId,
@@ -15,6 +17,7 @@ export default function AssignmentRoutes(app) {
     res.json(created);
   };
   const updateAssignment = async (req, res) => {
+    if (rejectNonEditor(req, res)) return;
     const status = await dao.updateAssignment(
       req.params.assignmentId,
       req.body,
@@ -22,6 +25,7 @@ export default function AssignmentRoutes(app) {
     res.send(status);
   };
   const deleteAssignment = async (req, res) => {
+    if (rejectNonEditor(req, res)) return;
     const status = await dao.deleteAssignment(req.params.assignmentId);
     res.send(status);
   };
